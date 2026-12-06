@@ -1,0 +1,20 @@
+{
+  "name": "gitman",
+  "package": "gitman",
+  "version": "1.0.0",
+  "title": "مكتبة gitman — مكتبة gitman للغة APL للغة APL",
+  "description": "مكتبة gitman للغة APL. كلمات عربية للغة APL تلف حزمة gitman.",
+  "entry": "gitman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gitman"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gitman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gitman"
+}
